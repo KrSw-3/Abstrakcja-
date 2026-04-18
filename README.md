@@ -1,1 +1,3 @@
 # Abstrakcja-
+Abstrakcja polega na uproszczeniu rzeczywistości w kodzie poprzez wyodrębnienie jedynie tych cech i zachowań obiektu, które są kluczowe dla danego programu. Jednocześnie pomijane są w niej zbędne szczegóły techniczne. W praktyce sprowadza się ona do dwóch aspektów: Modelowania: Wybierania istotnych cech (np. w systemie bankowym dla „Klienta” są to tylko PESEL i saldo, a nie kolor oczu). Oddzielenia interfejsu od implementacji: Określania, co dany obiekt robi (np. pilot.zmieńKanał()), bez wnikania w fizyczny sposób przesyłania sygnału. Dzięki temu podejściu programista może pracować na wysokim poziomie ogólności, co ułatwia zarządzanie skomplikowanym projektem.
+
