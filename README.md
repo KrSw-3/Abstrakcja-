@@ -8,10 +8,11 @@ W programowaniu wygląda to podobnie:
 Tworzy się klasy lub interfejsy, które definiują zachowanie (np. jedź(), zatrzymaj()),
 ale nie pokazuje się od razu całej logiki ich działania.
 
-Prosty przykład
+Prosty przykład:
 Istnieje klasa Zwierzę:
 określa, że każde zwierzę może wydajDźwięk(),
 ale nie definiuje dokładnie, jak to robi.
+
 Dopiero konkretne klasy:
 Pies → szczeka,
 Kot → miauczy.
