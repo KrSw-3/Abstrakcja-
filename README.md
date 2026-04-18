@@ -14,8 +14,11 @@ określa, że każde zwierzę może wydajDźwięk(),
 ale nie definiuje dokładnie, jak to robi.
 
 Dopiero konkretne klasy:
+
 Pies → szczeka,
+
 Kot → miauczy.
+
 Kod korzystający z klasy Zwierzę nie musi wiedzieć, jak dokładnie działa każdy przypadek — wystarczy, że wie, że dźwięk można wydać.
 
 Po co się to stosuje?
