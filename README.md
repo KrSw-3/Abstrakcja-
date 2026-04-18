@@ -9,6 +9,7 @@ Tworzy się klasy lub interfejsy, które definiują zachowanie (np. jedź(), zat
 ale nie pokazuje się od razu całej logiki ich działania.
 
 Prosty przykład:
+
 Istnieje klasa Zwierzę:
 określa, że każde zwierzę może wydajDźwięk(),
 ale nie definiuje dokładnie, jak to robi.
