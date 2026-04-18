@@ -10,7 +10,7 @@ ale nie pokazuje się od razu całej logiki ich działania.
 
 Prosty przykład:
 
-Istnieje klasa Zwierzę:
+Istnieje klasa Zwierzę, która
 określa, że każde zwierzę może wydajDźwięk(),
 ale nie definiuje dokładnie, jak to robi.
 
