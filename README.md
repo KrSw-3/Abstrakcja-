@@ -7,6 +7,7 @@ To właśnie jest abstrakcja — korzysta się z prostego interfejsu, a szczegó
 W programowaniu wygląda to podobnie:
 Tworzy się klasy lub interfejsy, które definiują zachowanie (np. jedź(), zatrzymaj()),
 ale nie pokazuje się od razu całej logiki ich działania.
+
 Prosty przykład
 Istnieje klasa Zwierzę:
 określa, że każde zwierzę może wydajDźwięk(),
@@ -15,7 +16,8 @@ Dopiero konkretne klasy:
 Pies → szczeka,
 Kot → miauczy.
 Kod korzystający z klasy Zwierzę nie musi wiedzieć, jak dokładnie działa każdy przypadek — wystarczy, że wie, że dźwięk można wydać.
+
 Po co się to stosuje?
-kod jest prostszy do zrozumienia,
-łatwiej go zmieniać i rozwijać,
-można operować na ogólnych zasadach zamiast na szczegółach.
+- kod jest prostszy do zrozumienia,
+- łatwiej go zmieniać i rozwijać,
+- można operować na ogólnych zasadach zamiast na szczegółach.
